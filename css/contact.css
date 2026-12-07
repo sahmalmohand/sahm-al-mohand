@@ -2,14 +2,14 @@
 /* CONTACT & REGISTRATION */
 .contact-section{background:#08090b;color:#F3F3F3;padding:82px 7.5% 96px;direction:rtl;scroll-margin-top:86px}
 .contact-container{max-width:1450px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:56px;align-items:start}
-.contact-eyebrow{display:block;color:#D5B45D;font:600 12px 'Space Mono',monospace;letter-spacing:1.5px;direction:ltr;text-align:right;margin:0 0 14px}
+.contact-eyebrow{display:block;color:#119A98;font:600 12px 'Space Mono',monospace;letter-spacing:1.5px;direction:ltr;text-align:right;margin:0 0 14px}
 .contact-info h2{font-size:clamp(38px,3.5vw,48px);font-weight:900;line-height:1.25;margin:0 0 18px}
 .contact-intro{font-size:17px;line-height:2.05;color:#C0C2C9;margin:0 0 36px}
-.social-heading{font-size:16px;color:#D5B45D;font-weight:800;margin:0 0 16px}
+.social-heading{font-size:16px;color:#119A98;font-weight:800;margin:0 0 16px}
 .social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
 .social-card{display:flex;align-items:center;gap:12px;min-width:0;padding:16px 14px;background:#10131b;border:1px solid rgba(255,255,255,.1);border-radius:14px;text-decoration:none;color:#F3F3F3;transition:border-color .2s,transform .2s}
-.social-card:hover{border-color:rgba(213,180,93,.45);transform:translateY(-2px)}
-.social-mark{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;border-radius:10px;background:#191e29;color:#D5B45D;font-size:22px;font-weight:800}
+.social-card:hover{border-color:rgba(17, 154, 152, .45);transform:translateY(-2px)}
+.social-mark{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;border-radius:10px;background:#191e29;color:#119A98;font-size:22px;font-weight:800}
 .social-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
 .social-copy strong{font-size:14px}
 .social-copy small{font:11px 'Space Mono',monospace;color:#A1A2A8;direction:ltr;text-align:right}
@@ -26,29 +26,67 @@
 .contact-field select{color-scheme:dark}
 .contact-field textarea{resize:vertical;min-height:120px;line-height:1.8}
 .contact-field input::placeholder,.contact-field textarea::placeholder{color:#717986}
-.contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{border-color:#D5B45D;box-shadow:0 0 0 3px rgba(213,180,93,.09)}
+.contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{border-color:#119A98;box-shadow:0 0 0 3px rgba(17, 154, 152, .09)}
 .contact-message-field{margin-top:22px}
 .contact-consent{display:flex;align-items:flex-start;gap:10px;margin:22px 0;color:#AEB2BC;font-size:12px;line-height:1.9}
-.contact-consent input{width:17px;height:17px;flex:0 0 17px;margin-top:3px;accent-color:#D5B45D}
+.contact-consent input{width:17px;height:17px;flex:0 0 17px;margin-top:3px;accent-color:#119A98}
 .contact-submit-row{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.contact-submit{border:0;border-radius:9px;background:#D5B45D;color:#17130a;padding:14px 28px;min-width:138px;font:800 15px inherit;cursor:pointer;transition:filter .2s,transform .2s}
+.contact-submit{border:0;border-radius:9px;background:#119A98;color:#17130a;padding:14px 28px;min-width:138px;font:800 15px inherit;cursor:pointer;transition:filter .2s,transform .2s}
 .contact-submit:hover{filter:brightness(1.08);transform:translateY(-1px)}
 .contact-submit-note{font-size:12px;color:#7F8793}
-.contact-form-status{margin:15px 0 0;font-size:13px;color:#D5B45D;line-height:1.8}
+.contact-form-status{margin:15px 0 0;font-size:13px;color:#119A98;line-height:1.8}
 @media(max-width:1000px){.contact-container{grid-template-columns:1fr;gap:38px}.contact-info{max-width:780px}}
 @media(max-width:620px){.contact-section{padding:65px 5% 75px}.contact-form-card{padding:25px 20px}.form-fields-grid{grid-template-columns:1fr;gap:16px}.social-grid{gap:10px}.social-card{padding:13px 10px;gap:9px}.social-mark{width:38px;height:38px;flex-basis:38px}.contact-info h2{font-size:36px}.contact-intro{font-size:15px}.contact-form-heading h3{font-size:21px}}
 
-.contact-whatsapp-fallback{display:inline-block;margin-top:8px;color:#D5B45D;text-decoration:underline;font-weight:700}
+.contact-whatsapp-fallback{display:inline-block;margin-top:8px;color:#119A98;text-decoration:underline;font-weight:700}
 
 .contact-direct-registration{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 24px}
-.direct-register-link{display:flex;justify-content:center;align-items:center;gap:10px;padding:13px 12px;border:1px solid #D5B45D;border-radius:9px;color:#D5B45D;text-decoration:none;font-weight:800;font-size:14px;transition:.2s}
+.direct-register-link{display:flex;justify-content:center;align-items:center;gap:10px;padding:13px 12px;border:1px solid #119A98;border-radius:9px;color:#119A98;text-decoration:none;font-weight:800;font-size:14px;transition:.2s}
 .direct-register-link span{font-size:18px}
-.direct-register-link:hover{background:rgba(213,180,93,.1);transform:translateY(-1px)}
+.direct-register-link:hover{background:rgba(17, 154, 152, .1);transform:translateY(-1px)}
 .direct-register-telegram{border-color:#29A9EB;color:#29A9EB}
 .direct-register-telegram:hover{background:rgba(41,169,235,.09)}
 @media(max-width:520px){.contact-direct-registration{grid-template-columns:1fr}}
 
 /* Team Leader direct contacts */
-.social-card-team-leader{border-color:rgba(213,180,93,.28)}
-.social-card-team-leader .social-mark{color:#D5B45D}
-.social-card-team-leader:hover{border-color:rgba(213,180,93,.65)}
+.social-card-team-leader{border-color:rgba(17, 154, 152, .28)}
+.social-card-team-leader .social-mark{color:#119A98}
+.social-card-team-leader:hover{border-color:rgba(17, 154, 152, .65)}
+
+/* Official company social links: WhatsApp, X, Snapchat only */
+.social-grid-official{grid-template-columns:repeat(2,minmax(0,1fr))}
+.social-grid-official .social-mark{width:43px;height:43px;flex:0 0 43px;display:grid;place-items:center;border-radius:10px;background:rgba(17, 154, 152,.12);color:#119A98}
+.social-grid-official .social-mark svg{width:23px;height:23px;display:block;fill:currentColor}
+.social-grid-official .social-card{border-color:rgba(17, 154, 152,.22)}
+.social-grid-official .social-card:hover{border-color:rgba(17, 154, 152,.65);box-shadow:0 8px 24px rgba(17, 154, 152,.08)}
+.social-grid-official .social-copy strong{color:#F3F3F3}
+@media(max-width:620px){.social-grid-official{grid-template-columns:1fr}}
+
+/* Official app icons: consistent teal brand treatment */
+.social-grid-official .social-mark svg{width:23px;height:23px;fill:currentColor;stroke:none}
+.social-grid-official .social-card-telegram .social-mark,
+.social-grid-official .social-card-tiktok .social-mark{background:rgba(17, 154, 152,.12);color:#119A98}
+.direct-app-icon{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;margin-inline-start:5px}
+.direct-app-icon svg{width:18px;height:18px;fill:currentColor;stroke:none}
+
+
+/* High-resolution, recognizable official social app marks */
+.social-grid-official .social-mark{width:48px;height:48px;flex:0 0 48px;border-radius:50%;padding:9px;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.social-grid-official .social-mark svg{width:100%;height:100%;display:block;fill:currentColor;stroke:none}
+.social-card-whatsapp .social-mark{background:#25D366;color:#fff}
+.social-card-telegram .social-mark{background:#229ED9;color:#fff}
+.social-card-x .social-mark{background:#050505;color:#fff;border:1px solid rgba(255,255,255,.18)}
+.social-card-snapchat .social-mark{background:#FFFC00;color:#111}
+.social-card-tiktok .social-mark{background:#080808;color:#fff;border:1px solid rgba(255,255,255,.15)}
+.social-card-tiktok .social-mark svg{filter:drop-shadow(-2px 0 #25F4EE) drop-shadow(2px 1px #FE2C55)}
+.direct-register-whatsapp .direct-app-icon{color:#25D366}
+.direct-register-telegram .direct-app-icon{color:#229ED9}
+@media(max-width:620px){.social-grid-official .social-mark{width:44px;height:44px;flex-basis:44px}}
+
+
+/* Saudi-only registration fields */
+.saudi-phone-input-wrap{display:flex;align-items:stretch;gap:0;direction:ltr;width:100%;}
+.saudi-country-code{display:flex;align-items:center;justify-content:center;min-width:76px;padding:0 14px;background:#151b22;border:1px solid #39434d;border-right:0;border-radius:8px 0 0 8px;color:#119A98;font:700 14px 'Space Mono',monospace;direction:ltr;}
+.saudi-phone-input-wrap input{flex:1;min-width:0;border-radius:0 8px 8px 0!important;text-align:left;direction:ltr;letter-spacing:1px;}
+.saudi-phone-input-wrap:focus-within .saudi-country-code{border-color:#119A98;box-shadow:0 0 0 3px rgba(17,154,152,.09);}
+.saudi-field-hint{color:#858d98;font-size:11px;line-height:1.7;}

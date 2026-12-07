@@ -12,9 +12,9 @@
   --gvp-surface: #0D1016;
   --gvp-controls-bg: #090B10;
   --gvp-card-heading: #101319;
-  --gvp-gold: #C9A24B;
-  --gvp-gold-light: #E2C275;
-  --gvp-turquoise: #2BB3B1;
+  --gvp-gold: #119A98;
+  --gvp-gold-light: #119A98;
+  --gvp-turquoise: #119A98;
   --gvp-ivory: #F5F3EE;
   --gvp-silver: #A3A8B2;
 }
@@ -69,7 +69,7 @@
   max-width: 48rem;
   margin: 0 auto 3rem auto;
   background-color: var(--gvp-card-heading);
-  border: 1px solid rgba(201, 162, 75, 0.3);
+  border: 1px solid rgba(17, 154, 152, 0.3);
   border-radius: 0.75rem;
   padding: 2rem 1.5rem;
   text-align: center;
@@ -116,7 +116,7 @@
 }
 
 .gvp-gold-gradient {
-  background: linear-gradient(135deg, #F3DFAC 0%, #C9A24B 52%, #9B7831 100%);
+  background: linear-gradient(135deg, #65C9C5 0%, #119A98 52%, #0B6968 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -149,7 +149,7 @@
   display: flex;
   flex-direction: column;
   background-color: var(--gvp-surface);
-  border: 1px solid rgba(201, 162, 75, 0.25);
+  border: 1px solid rgba(17, 154, 152, 0.25);
   border-radius: 0.75rem;
   overflow: hidden;
   direction: rtl;
@@ -413,7 +413,7 @@
 }
 
 .gvp-btn-secondary:hover:not(:disabled) {
-  border-color: rgba(201, 162, 75, 0.5);
+  border-color: rgba(17, 154, 152, 0.5);
   color: var(--gvp-gold-light);
 }
 
@@ -429,20 +429,20 @@
 }
 
 .gvp-btn-export {
-  border-color: rgba(43, 179, 177, 0.35);
-  background-color: rgba(43, 179, 177, 0.08);
-  color: #66D1CF;
+  border-color: rgba(17, 154, 152, 0.35);
+  background-color: rgba(17, 154, 152, 0.08);
+  color: #119A98;
 }
 
 .gvp-btn-export:hover:not(:disabled) {
-  border-color: rgba(43, 179, 177, 0.7);
-  background-color: rgba(43, 179, 177, 0.16);
-  color: #A2EEEC;
+  border-color: rgba(17, 154, 152, 0.7);
+  background-color: rgba(17, 154, 152, 0.16);
+  color: #65C9C5;
 }
 
 .gvp-btn-export.is-exporting {
-  border-color: rgba(201, 162, 75, 0.55);
-  background-color: rgba(201, 162, 75, 0.14);
+  border-color: rgba(17, 154, 152, 0.55);
+  background-color: rgba(17, 154, 152, 0.14);
   color: var(--gvp-gold-light);
 }
 
@@ -464,8 +464,8 @@
   gap: 0.75rem;
   padding: 0.5rem 0.75rem;
   border-radius: 0.375rem;
-  border: 1px solid rgba(43, 179, 177, 0.28);
-  background-color: rgba(43, 179, 177, 0.08);
+  border: 1px solid rgba(17, 154, 152, 0.28);
+  background-color: rgba(17, 154, 152, 0.08);
   font-size: 0.75rem;
   color: #D4D7DD;
 }
@@ -524,8 +524,8 @@
 }
 
 .gvp-chapter-btn.is-active {
-  background-color: rgba(201, 162, 75, 0.15);
-  border-color: rgba(201, 162, 75, 0.5);
+  background-color: rgba(17, 154, 152, 0.15);
+  border-color: rgba(17, 154, 152, 0.5);
   color: var(--gvp-gold-light);
 }
 

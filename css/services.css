@@ -3,7 +3,7 @@
    INSTITUTIONAL SERVICES | SAHM AL-MOHAND
 ========================================= */
 .services-section{
-  --services-gold:#D5B45D;--services-teal:#36BDB8;--services-muted:#A1A2A8;
+  --services-gold:#119A98;--services-teal:#119A98;--services-muted:#A1A2A8;
   background:#08090b;color:#F3F3F3;padding:100px 7.5% 78px;direction:rtl;scroll-margin-top:82px
 }
 .services-container{max-width:1450px;margin:0 auto}
@@ -13,7 +13,7 @@
 .services-heading p{max-width:800px;margin:0;color:#C0C2C9;font-size:17px;line-height:2.05}
 .services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
 .service-card{min-width:0;min-height:394px;display:flex;flex-direction:column;padding:32px 34px 25px;background:#0e1118;border:1px solid rgba(255,255,255,.105);border-radius:16px;transition:transform .25s,border-color .25s,box-shadow .25s}
-.service-card:hover{transform:translateY(-5px);border-color:rgba(213,180,93,.35);box-shadow:0 16px 34px rgba(0,0,0,.22)}
+.service-card:hover{transform:translateY(-5px);border-color:rgba(17, 154, 152, .35);box-shadow:0 16px 34px rgba(0,0,0,.22)}
 .service-card-top{display:flex;align-items:center;justify-content:space-between;padding-bottom:17px;border-bottom:1px solid rgba(255,255,255,.09);margin-bottom:22px}
 .service-number{font:12px 'Space Mono',monospace;color:#A1A2A8;direction:ltr}
 .service-icon{width:49px;height:49px;border-radius:11px;display:grid;place-items:center;background:#171b25;border:1px solid rgba(255,255,255,.075);color:var(--services-gold)}
@@ -22,9 +22,9 @@
 .service-category{font:10px 'Space Mono',monospace;letter-spacing:.45px;color:#A1A2A8;direction:ltr;text-align:left;display:block;min-height:18px;margin-bottom:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .service-card h3{font-size:23px;line-height:1.5;font-weight:850;margin:0 0 12px;color:#F3F3F3}
 .service-card p{font-size:15px;line-height:2;color:#AEB2BC;margin:0 0 25px}
-.service-action{margin-top:auto;padding-top:20px;border-top:1px solid rgba(255,255,255,.09);display:flex;align-items:center;gap:12px;color:#DCC176;text-decoration:none;font-size:15px;font-weight:700;transition:color .2s,gap .2s}
+.service-action{margin-top:auto;padding-top:20px;border-top:1px solid rgba(255,255,255,.09);display:flex;align-items:center;gap:12px;color:#119A98;text-decoration:none;font-size:15px;font-weight:700;transition:color .2s,gap .2s}
 .service-action span{font-size:20px;line-height:1}
-.service-action:hover{color:#F3D98C;gap:17px}
+.service-action:hover{color:#119A98;gap:17px}
 .services-disclaimer{margin:28px 0 0;color:#777D89;font-size:12px;line-height:1.8;text-align:right}
 .why-sahm-section{background:#0a0d13;color:#F3F3F3;padding:86px 7.5% 100px;direction:rtl}
 .why-sahm-container{max-width:1450px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:58px;align-items:start}
@@ -33,12 +33,12 @@
 .why-sahm-lead{color:#C0C2C9;font-size:16px;line-height:2.1;margin:0 0 34px}
 .why-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .why-stat{min-height:132px;padding:19px 20px;background:#11151e;border:1px solid rgba(255,255,255,.09);border-radius:14px;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
-.why-stat strong{font:800 32px 'Space Mono',monospace;color:#D5B45D;direction:ltr}
+.why-stat strong{font:800 32px 'Space Mono',monospace;color:#119A98;direction:ltr}
 .why-stat span{font-size:15px;font-weight:750;color:#F3F3F3}
 .why-stat small{font-size:12px;color:#9298A4}
 .why-reasons{border-top:1px solid rgba(255,255,255,.1)}
 .why-reason{display:grid;grid-template-columns:40px 1fr;gap:15px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.1)}
-.why-reason>span{font:12px 'Space Mono',monospace;color:#D5B45D;padding-top:5px;direction:ltr}
+.why-reason>span{font:12px 'Space Mono',monospace;color:#119A98;padding-top:5px;direction:ltr}
 .why-reason h3{font-size:19px;line-height:1.5;margin:0 0 4px;font-weight:800;color:#F3F3F3}
 .why-reason p{font-size:14px;line-height:1.9;margin:0;color:#AEB2BC}
 @media(max-width:1100px){

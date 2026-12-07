@@ -90,3 +90,249 @@
 .saudi-phone-input-wrap input{flex:1;min-width:0;border-radius:0 8px 8px 0!important;text-align:left;direction:ltr;letter-spacing:1px;}
 .saudi-phone-input-wrap:focus-within .saudi-country-code{border-color:#119A98;box-shadow:0 0 0 3px rgba(17,154,152,.09);}
 .saudi-field-hint{color:#858d98;font-size:11px;line-height:1.7;}
+
+
+/* Social contact cards — clean outlined icon treatment */
+.social-grid-official .social-card {
+    min-height: 88px;
+    padding: 18px 22px;
+    border: 1px solid rgba(190,198,210,.42);
+    border-radius: 16px;
+    background: linear-gradient(145deg, rgba(20,23,32,.72), rgba(12,14,20,.88));
+    gap: 20px;
+}
+.social-grid-official .social-mark {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent !important;
+    color: #F3F3F3 !important;
+    box-shadow: none;
+}
+.social-grid-official .social-mark svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: none !important;
+}
+.social-grid-official .social-copy strong {
+    font-size: 15px;
+    font-weight: 600;
+}
+.social-grid-official .social-copy small {
+    font-size: 12px;
+    color: #C3C7D0;
+}
+.social-grid-official .social-external {
+    color: #AEB4C0;
+}
+@media(max-width:620px) {
+    .social-grid-official .social-card { min-height: 76px; padding: 14px 16px; }
+    .social-grid-official .social-mark { width: 36px; height: 36px; flex-basis: 36px; }
+}
+
+
+/* Official social cards — match the clean reference layout */
+.social-grid-official {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 18px;
+}
+.social-grid-official .social-card {
+    direction: ltr;
+    display: flex;
+    align-items: center;
+    min-height: 90px;
+    padding: 16px 22px;
+    gap: 22px;
+    border: 1px solid rgba(190,198,210,.48);
+    border-radius: 16px;
+    background: linear-gradient(145deg, #11141d, #0d1017);
+}
+.social-grid-official .social-mark {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent !important;
+    color: #F3F3F3 !important;
+    box-shadow: none;
+}
+.social-grid-official .social-mark svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: none !important;
+}
+.social-grid-official .social-copy {
+    direction: rtl;
+    flex: 1;
+    text-align: right;
+}
+.social-grid-official .social-copy strong {
+    color: #F3F3F3;
+    font-size: 15px;
+    font-weight: 650;
+}
+.social-grid-official .social-copy small {
+    color: #C3C7D0;
+    font-size: 12px;
+    text-align: right;
+}
+.social-grid-official .social-external { display: none; }
+.social-grid-official .social-card:last-child { grid-column: 1 / -1; }
+@media (max-width: 620px) {
+    .social-grid-official { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .social-grid-official .social-card { min-height: 76px; padding: 12px 10px; gap: 10px; }
+    .social-grid-official .social-mark { width: 32px; height: 32px; flex-basis: 32px; }
+    .social-grid-official .social-copy strong { font-size: 12px; }
+    .social-grid-official .social-copy small { font-size: 10px; }
+}
+@media (max-width: 380px) {
+    .social-grid-official { grid-template-columns: 1fr; }
+    .social-grid-official .social-card:last-child { grid-column: auto; }
+}
+
+/* Final official social cards: equal dimensions, white outline logos, centered inline content */
+.social-grid-official {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 18px;
+}
+.social-grid-official .social-card {
+    box-sizing: border-box;
+    width: 100%;
+    height: 90px;
+    min-height: 90px;
+    padding: 14px 18px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    direction: ltr;
+    border: 1px solid rgba(243,243,243,.72);
+    border-radius: 15px;
+    background: #10131b;
+    color: #F3F3F3;
+    text-decoration: none;
+}
+.social-grid-official .social-card:last-child { grid-column: 1 / -1; }
+.social-grid-official .social-mark {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    flex: 0 0 38px;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent !important;
+    color: #FFFFFF !important;
+    box-shadow: none !important;
+}
+.social-grid-official .social-mark svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: none !important;
+}
+.social-grid-official .social-copy {
+    display: flex;
+    flex: 0 0 auto;
+    min-width: 0;
+    direction: ltr;
+    text-align: left;
+}
+.social-grid-official .social-copy strong {
+    color: #FFFFFF;
+    font-family: 'Space Mono', 'Cairo', sans-serif;
+    font-size: 19px;
+    line-height: 1.2;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.social-grid-official .social-external { display: none !important; }
+.social-grid-official .social-card:hover {
+    border-color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(255,255,255,.045);
+}
+@media (max-width: 620px) {
+    .social-grid-official { gap: 10px; }
+    .social-grid-official .social-card { height: 78px; min-height: 78px; padding: 10px 8px; gap: 8px; }
+    .social-grid-official .social-mark { width: 30px; height: 30px; min-width: 30px; flex-basis: 30px; }
+    .social-grid-official .social-copy strong { font-size: 12px; }
+}
+@media (max-width: 380px) {
+    .social-grid-official { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .social-grid-official .social-card { gap: 6px; }
+    .social-grid-official .social-copy strong { font-size: 10px; }
+}
+
+
+/* Final alignment: center each icon+text group while keeping every icon and text edge aligned */
+.social-grid-official .social-card {
+    display: grid;
+    grid-template-columns: 40px 220px;
+    justify-content: center;
+    align-items: center;
+    column-gap: 18px;
+    direction: ltr;
+}
+.social-grid-official .social-mark {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    flex: none;
+    justify-self: center;
+}
+.social-grid-official .social-copy {
+    display: flex;
+    width: 220px;
+    min-width: 0;
+    justify-content: flex-start;
+    align-items: center;
+    text-align: left;
+    direction: ltr;
+}
+.social-grid-official .social-copy strong {
+    display: block;
+    text-align: left;
+    white-space: nowrap;
+    font-size: 18px;
+}
+@media (max-width: 620px) {
+    .social-grid-official .social-card {
+        grid-template-columns: 30px minmax(0, 1fr);
+        column-gap: 9px;
+    }
+    .social-grid-official .social-mark {
+        width: 30px; height: 30px; min-width: 30px;
+    }
+    .social-grid-official .social-copy { width: auto; }
+    .social-grid-official .social-copy strong { font-size: 12px; }
+}
+@media (max-width: 380px) {
+    .social-grid-official .social-card { column-gap: 6px; }
+    .social-grid-official .social-copy strong { font-size: 10px; }
+}

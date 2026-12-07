@@ -18,17 +18,3 @@ dist/
 # System files
 .DS_Store
 Thumbs.db
-# Temporary files
-*.tmp
-*.bak
-*.swp
-
-# Environment and secrets
-.env.*
-!.env.example
-
-# IDE and system
-.idea/
-.vscode/
-.DS_Store
-Thumbs.db

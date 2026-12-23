@@ -1,0 +1,113 @@
+
+/* =========================================================
+   SAHM AL-MOHAND | MOBILE RESPONSIVE OVERRIDES
+   Loaded after the original styles. Desktop layout unchanged.
+========================================================= */
+html, body { max-width:100%; overflow-x:hidden; }
+img, video, canvas, svg { max-width:100%; }
+.container, .courses-container, .services-container,
+.why-sahm-container, .saudi-market-container,
+.gold-market-container, .contact-container {
+  min-width:0;
+}
+button, a, input, select, textarea { -webkit-tap-highlight-color:transparent; }
+
+@media (max-width: 768px) {
+  .container { width: min(92%, 680px); }
+  .navbar { height:70px; }
+  .navbar-container { width:92%; gap:10px; }
+  .brand img { width:118px; height:44px; }
+  .nav-cta { margin-right:0; padding:9px 12px; font-size:11px; }
+  .menu-toggle { padding:8px; }
+  .nav-links {
+    max-height:calc(100vh - 70px);
+    overflow-y:auto;
+    align-items:stretch;
+    gap:0;
+    padding:10px 5% 18px;
+  }
+  .nav-links a { display:block; width:100%; padding:11px 0; border-bottom:1px solid rgba(255,255,255,.06); }
+
+  .hero-section { min-height:0; padding:48px 0 55px; }
+  .hero-container { grid-template-columns:minmax(0,1fr); gap:28px; }
+  .hero-content h1 { font-size:clamp(35px,9vw,52px); line-height:1.35; }
+  .hero-content h2 { font-size:clamp(19px,5vw,24px); }
+  .hero-description { font-size:15px; line-height:1.95; margin-bottom:25px; }
+  .hero-actions { flex-wrap:wrap; gap:10px; }
+  .hero-actions .btn { flex:1 1 100%; min-height:50px; font-size:15px; }
+
+  .market-card { min-height:0; padding:22px 18px; }
+  .market-card-grid, .market-features, .about-grid { grid-template-columns:1fr; }
+  .about-section, .saudi-market-section, .us-market-section,
+  .gold-market-section, .courses-section, .services-section,
+  .contact-section { padding-left:5%; padding-right:5%; }
+
+  .saudi-market-section { padding-top:55px; padding-bottom:65px; }
+  .saudi-market-hero { grid-template-columns:minmax(0,1fr); gap:22px; }
+  .saudi-analysis-layout { grid-template-columns:minmax(0,1fr) !important; gap:16px; }
+  .saudi-analysis-card, .saudi-chart-panel { min-width:0; width:100%; }
+  .saudi-chart-wrapper, .saudi-chart-canvas-wrap { max-width:100%; }
+  .saudi-chart-header, .saudi-chart-stats { flex-wrap:wrap; }
+  .saudi-chart-toolbar { flex-wrap:wrap; }
+
+  .us-analysis-layout { grid-template-columns:minmax(0,1fr) !important; gap:16px; }
+  .us-chart-panel, .us-analysis-card { min-width:0; width:100%; }
+  .us-chart-wrapper { height:300px; min-height:250px; }
+  .us-chart-stats { flex-wrap:wrap; justify-content:space-between; }
+  .us-chart-header { gap:12px; }
+  .us-chart-indicators { flex-wrap:wrap; }
+
+  .gold-market-section { padding-top:55px; padding-bottom:65px; }
+  .gold-market-hero { grid-template-columns:minmax(0,1fr); gap:22px; }
+  .gold-chart-layout { grid-template-columns:minmax(0,1fr) !important; gap:16px; }
+  .gold-chart-panel, .gold-analysis-card { min-width:0; width:100%; }
+  .gold-chart-canvas-wrap { height:260px; min-height:230px; }
+  .gold-chart-stats { justify-content:space-between; }
+  .gold-chart-toolbar { flex-wrap:wrap; }
+
+  .market-portfolios { width:92%; padding:16px; margin:32px auto 45px; }
+  .market-portfolios-heading { flex-direction:column; align-items:flex-start; gap:10px; }
+  .portfolio-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  .portfolio-media { height:210px; }
+
+  .courses-section { padding-top:55px; padding-bottom:65px; }
+  .courses-intro { grid-template-columns:minmax(0,1fr); gap:20px; }
+  .courses-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .services-grid { grid-template-columns:minmax(0,1fr); }
+  .why-sahm-container { grid-template-columns:minmax(0,1fr); gap:30px; }
+
+  .contact-section { padding-top:55px; padding-bottom:65px; }
+  .contact-container { grid-template-columns:minmax(0,1fr); gap:28px; }
+  .contact-form-card { padding:24px 18px; }
+  .form-fields-grid { grid-template-columns:minmax(0,1fr); }
+  .social-grid-official { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .social-grid-official .social-card { height:76px; gap:10px; padding:10px; }
+  .social-grid-official .social-copy strong { font-size:14px; }
+}
+
+@media (max-width: 480px) {
+  .navbar { height:64px; }
+  .navbar-container { width:94%; }
+  .brand img { width:104px; height:40px; }
+  .nav-cta { padding:8px 10px; font-size:10px; }
+  .nav-links { max-height:calc(100vh - 64px); }
+  .hero-section { padding-top:35px; }
+  .hero-content h1 { font-size:34px; }
+  .hero-content h2 { font-size:18px; }
+  .hero-description { font-size:14px; }
+  .section-heading h2, .services-heading h2,
+  .why-sahm-content h2, .courses-intro h2,
+  .gold-market-heading h2 { font-size:clamp(25px,7vw,32px); }
+  .portfolio-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .portfolio-media { height:175px; }
+  .portfolio-card-caption { align-items:flex-start; flex-direction:column; }
+  .courses-grid { grid-template-columns:minmax(0,1fr); }
+  .course-filter-btn { min-width:0; }
+  .contact-form-heading h3 { font-size:20px; }
+  .social-grid-official { gap:9px; }
+  .social-grid-official .social-card { height:68px; }
+  .social-grid-official .social-mark { width:30px; height:30px; min-width:30px; flex-basis:30px; }
+  .social-grid-official .social-copy strong { font-size:12px; white-space:normal; }
+  .us-chart-wrapper { height:260px; min-height:220px; }
+  .gold-chart-canvas-wrap { height:230px; min-height:210px; }
+}
